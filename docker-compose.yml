@@ -1,0 +1,6 @@
+services:
+  web-caching-simulator:
+    build: .
+    container_name: cache-web-container
+    ports:
+      - "8501:8501"

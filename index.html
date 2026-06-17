@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Streaming Video Cache System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#111827;
+    color:white;
+}
+
+header{
+    background:#dc2626;
+    text-align:center;
+    padding:30px;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+}
+
+.card{
+    background:#1f2937;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+.card h2{
+    color:#ef4444;
+    margin-bottom:10px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.box{
+    background:#374151;
+    padding:15px;
+    border-radius:10px;
+}
+
+.flow{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:15px;
+}
+
+.flow div{
+    background:#dc2626;
+    padding:10px 20px;
+    border-radius:8px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+    background:#000;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🎬 Streaming Video Cache System</h1>
+    <p>Redis Cache, CDN, Cache Invalidation & Eviction</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>👨‍💻 Identitas</h2>
+        <p>Nama : MUH. EKA ANDRI SETIAWAN</p>
+        <p>Prodi : Informatika</p>
+        <p>Konsentrasi : Rekayasa Perangkat Lunak</p>
+    </div>
+
+    <div class="card">
+        <h2>📖 Studi Kasus</h2>
+        <p>
+            Platform streaming video membutuhkan Redis Cache dan CDN
+            untuk mempercepat akses data pengguna serta distribusi video.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>⚙ Konsep Sistem</h2>
+
+        <div class="grid">
+
+            <div class="box">
+                <h3>Cache Hit</h3>
+                <p>Data ditemukan di Redis.</p>
+            </div>
+
+            <div class="box">
+                <h3>Cache Miss</h3>
+                <p>Data diambil dari Database.</p>
+            </div>
+
+            <div class="box">
+                <h3>CDN</h3>
+                <p>Video diambil dari server terdekat.</p>
+            </div>
+
+            <div class="box">
+                <h3>Eviction</h3>
+                <p>Cache lama dihapus saat penuh.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🔄 Alur Sistem</h2>
+
+        <div class="flow">
+            <div>User</div>
+            ➜
+            <div>Redis</div>
+            ➜
+            <div>Database</div>
+            ➜
+            <div>CDN</div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Streaming Cache Demo
+</footer>
+
+</body>
+</html>
